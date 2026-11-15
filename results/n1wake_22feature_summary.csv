@@ -1,0 +1,3 @@
+method,pooled_accuracy,pooled_macro_f1
+Original 22-feature model remapped,0.8716748301897004,0.7805462817654153
+Retrained N1-Wake 22-feature,0.8738758242452124,0.7821960974193496

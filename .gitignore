@@ -1,0 +1,14 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+.DS_Store
+*.edf
+*.rec
+*.hyp
+*.npz
+*.pkl
+*.joblib
+sleep_staging_combined_50people.npz
+data/raw/
+data/intermediate/

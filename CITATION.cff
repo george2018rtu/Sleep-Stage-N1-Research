@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript and this code release when using these analyses."
+title: "Sleep-EDF N1 staging: participant-grouped and temporal feature analyses"
+type: software
+authors:
+  - family-names: "[insert family name]"
+    given-names: "[insert given name]"
+repository-code: "https://github.com/[account]/[repository]"
+version: "1.0.0"
+date-released: "[yyyy-mm-dd]"

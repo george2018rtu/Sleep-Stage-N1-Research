@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+mne
+requests
+beautifulsoup4
+pyedflib
+matplotlib
+nbformat
+torch

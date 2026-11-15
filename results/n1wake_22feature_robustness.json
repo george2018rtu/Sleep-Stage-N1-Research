@@ -1,0 +1,20 @@
+{
+  "summary": [
+    {
+      "method": "Original 22-feature model remapped",
+      "pooled_accuracy": 0.8716748301897004,
+      "pooled_macro_f1": 0.7805462817654153
+    },
+    {
+      "method": "Retrained N1-Wake 22-feature",
+      "pooled_accuracy": 0.8738758242452124,
+      "pooled_macro_f1": 0.7821960974193496
+    }
+  ],
+  "mean_paired_participant_difference": 0.0023736859482825045,
+  "bootstrap_95_ci": [
+    -0.0009358261076544288,
+    0.005754919094221786
+  ],
+  "notes": "Exploratory robustness check selected after prior feature tests; not an independent validation sample."
+}
