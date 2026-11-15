@@ -112,3 +112,15 @@ Generative AI was used to assist in coding, analysis interpretation and manuscri
 The independent 20-person holdout and LSTM analyses already have completed original result archives; this additional notebook does **not** rerun those expensive experiments. They have their own preserved source notebooks and predictions. `scripts/06_verify_archived_predictions.py` checks consistency between the saved predictions and archived summary tables, and rejects any overlap between development and confirmation participants when supplied the feature matrix locally.
 
 **Important:** This repository is a research reproducibility package, not a clinical product and not an independently reproduced raw-signal pipeline.
+
+## Dataset attribution
+
+The derived feature matrix `sleep_staging_combined_50people.npz` was generated from the Sleep-EDF Database Expanded, version 1.0.0, hosted by PhysioNet.
+
+Original dataset: https://physionet.org/content/sleep-edfx/1.0.0/
+
+Original dataset DOI: https://doi.org/10.13026/C2X676
+
+Original dataset license: Open Data Commons Attribution License v1.0 (ODC-By 1.0): https://physionet.org/content/sleep-edfx/view-license/1.0.0/
+
+The derived file contains handcrafted sleep-staging features and reference labels rather than original PSG waveforms. The repository's MIT License applies to the original code and does not replace the source dataset's license.
