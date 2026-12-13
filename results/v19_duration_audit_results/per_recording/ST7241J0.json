@@ -1,0 +1,24 @@
+{
+  "row": {
+    "recording": "ST7241J0",
+    "participant": "ST724",
+    "psg_mode": "validated_header_only",
+    "hypnogram": "ST7241JO-Hypnogram.edf",
+    "hypnogram_sha256": "272429278d9ccd487f085385dc22bad7ddbe8e052116db7d45d812d6c6a2326c",
+    "sfreq": 100.0,
+    "n_times": 3261000,
+    "complete_signal_epochs": 1087,
+    "old_duration_s": 32609,
+    "corrected_duration_s": 32610,
+    "archived_retained": 1021,
+    "old_retained": 1021,
+    "corrected_retained": 1021,
+    "archive_vs_old_missing": 0,
+    "archive_vs_old_extra": 0,
+    "archive_vs_old_changed_labels": 0,
+    "added_epochs": 0,
+    "removed_epochs": 0,
+    "changed_labels": 0
+  },
+  "differences": []
+}

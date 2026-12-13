@@ -1,0 +1,13 @@
+{
+  "inputs": {
+    "sleep_staging_combined_50people.npz": "158b97e56400548a060c0d629cb4b4405407d139a9b470de8c450823fdc2e2d2",
+    "n1_verified_temporal_results.zip": "9672ebdb2cfbd37f4fbfeac8c1efc96fa15e6b92081110411350b55957df2633"
+  },
+  "script_sha256": "2ac520ffc43ab77b825742d6416663e244ca70a44aa34d48f2b6d14afafcae79",
+  "python": "3.12.10",
+  "numpy": "2.4.6",
+  "mne": "1.13.2",
+  "requests": "2.34.2",
+  "source": "https://physionet.org/files/sleep-edfx/1.0.0/",
+  "purpose": "annotation endpoint audit only; no waveform or model validation"
+}

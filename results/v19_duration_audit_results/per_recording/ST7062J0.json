@@ -1,0 +1,24 @@
+{
+  "row": {
+    "recording": "ST7062J0",
+    "participant": "ST706",
+    "psg_mode": "validated_header_only",
+    "hypnogram": "ST7062JR-Hypnogram.edf",
+    "hypnogram_sha256": "0b092268ba6227edc1d316f5b7073ba0cf67c9d9eb08b272bc1e9e2effa94a22",
+    "sfreq": 100.0,
+    "n_times": 3278000,
+    "complete_signal_epochs": 1092,
+    "old_duration_s": 32779,
+    "corrected_duration_s": 32780,
+    "archived_retained": 952,
+    "old_retained": 952,
+    "corrected_retained": 952,
+    "archive_vs_old_missing": 0,
+    "archive_vs_old_extra": 0,
+    "archive_vs_old_changed_labels": 0,
+    "added_epochs": 0,
+    "removed_epochs": 0,
+    "changed_labels": 0
+  },
+  "differences": []
+}

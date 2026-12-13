@@ -1,0 +1,24 @@
+{
+  "row": {
+    "recording": "ST7071J0",
+    "participant": "ST707",
+    "psg_mode": "validated_header_only",
+    "hypnogram": "ST7071JA-Hypnogram.edf",
+    "hypnogram_sha256": "c04fa7ed07a41800e8cf7a98957682a88101638a51ab25194a1573b4d48be342",
+    "sfreq": 100.0,
+    "n_times": 2746000,
+    "complete_signal_epochs": 915,
+    "old_duration_s": 27459,
+    "corrected_duration_s": 27460,
+    "archived_retained": 821,
+    "old_retained": 821,
+    "corrected_retained": 821,
+    "archive_vs_old_missing": 0,
+    "archive_vs_old_extra": 0,
+    "archive_vs_old_changed_labels": 0,
+    "added_epochs": 0,
+    "removed_epochs": 0,
+    "changed_labels": 0
+  },
+  "differences": []
+}

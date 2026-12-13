@@ -1,0 +1,53 @@
+{
+  "inputs": {
+    "sleep_staging_combined_50people.npz": "158b97e56400548a060c0d629cb4b4405407d139a9b470de8c450823fdc2e2d2",
+    "n1_verified_temporal_results.zip": "9672ebdb2cfbd37f4fbfeac8c1efc96fa15e6b92081110411350b55957df2633",
+    "n1_independent_cohort_results.zip": "bcaf70dea1aab6aed0074db64d7c4fe82cbe7ff11699c5d6592dc39ac3b273fc",
+    "C:\\Users\\George\\Downloads\\N1_Unused_Participants_Confirmation_Colab_fresh_copy.ipynb": "78fa486e39c00c3b698e5da824f26fc2c0b6c4bda2921efd1d3264245f9ca02e",
+    "C:\\Users\\George\\Downloads\\SleepStaging_Independent_EEG_EOG_Feature_Audit_Colab.ipynb": "47ded687feafa1003a8dab4ac778df95c4bab45f73759c07d7b1dbf817dee1a7"
+  },
+  "script_sha256": "5534b23499b5fa866c7efe344f04f92206e330b41f582937bd9be4d90c9bde02",
+  "python": "3.12.10",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1",
+  "mne": "1.13.2",
+  "model": {
+    "n_estimators": 300,
+    "max_depth": 20,
+    "min_samples_split": 5,
+    "min_samples_leaf": 2,
+    "class_weight": "balanced",
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "relative_tolerance": 1e-05,
+  "absolute_tolerances": [
+    1e-11,
+    1e-11,
+    1e-15,
+    1e-10,
+    1e-10,
+    1e-10,
+    1e-10,
+    1e-06,
+    1e-06,
+    1e-06,
+    1e-06,
+    1e-11,
+    1e-11,
+    1e-15,
+    1e-10,
+    1e-10,
+    1e-10,
+    1e-10,
+    1e-06,
+    1e-06,
+    1e-06,
+    1e-06
+  ],
+  "near_flat_threshold": 1e-30,
+  "reference": "reconstructed MNE/full FFT features; original feature matrix unavailable",
+  "duration": "corrected sample-count rule",
+  "cohort": "frozen archived selection; no tuning or replacements"
+}

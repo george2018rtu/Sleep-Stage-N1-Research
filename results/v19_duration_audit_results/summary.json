@@ -1,0 +1,20 @@
+{
+  "recordings_expected": 51,
+  "recordings_completed": 51,
+  "recordings_failed": 0,
+  "complete": true,
+  "archived_retained": 110859,
+  "old_retained": 110859,
+  "corrected_retained": 110859,
+  "archive_vs_old_missing": 0,
+  "archive_vs_old_extra": 0,
+  "archive_vs_old_changed_labels": 0,
+  "added_epochs": 0,
+  "removed_epochs": 0,
+  "changed_labels": 0,
+  "original_rule_matches_archive": true,
+  "old_and_corrected_identical": true,
+  "header_only_recordings": 51,
+  "full_psg_recordings": 0,
+  "audit_pass": true
+}
