@@ -1,0 +1,24 @@
+{
+  "row": {
+    "recording": "SC4072E0",
+    "participant": "SC407",
+    "psg_mode": "validated_header_only",
+    "hypnogram": "SC4072EH-Hypnogram.edf",
+    "hypnogram_sha256": "a87fa7816b6b5c82b2d4d1f9d4b7ff3984232ab2af2a54eeb4b705cfba446f5a",
+    "sfreq": 100.0,
+    "n_times": 8310000,
+    "complete_signal_epochs": 2770,
+    "old_duration_s": 83099,
+    "corrected_duration_s": 83100,
+    "archived_retained": 2770,
+    "old_retained": 2770,
+    "corrected_retained": 2770,
+    "archive_vs_old_missing": 0,
+    "archive_vs_old_extra": 0,
+    "archive_vs_old_changed_labels": 0,
+    "added_epochs": 0,
+    "removed_epochs": 0,
+    "changed_labels": 0
+  },
+  "differences": []
+}

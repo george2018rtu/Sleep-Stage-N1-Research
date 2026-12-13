@@ -1,0 +1,36 @@
+{
+  "inputs": {
+    "sleep_staging_combined_50people.npz": "158b97e56400548a060c0d629cb4b4405407d139a9b470de8c450823fdc2e2d2",
+    "n1_verified_temporal_results.zip": "9672ebdb2cfbd37f4fbfeac8c1efc96fa15e6b92081110411350b55957df2633",
+    "n1_eeg_eog_robustness_results.zip": "baef43d2f654045aeb0ea7851af05705c074c41c9026412f57a7cc9d63bee40d"
+  },
+  "script_sha256": "442fb26a280c02b04864adfad908fe964f26e6136c30662f714fb713ab109247",
+  "python": "3.12.10",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1",
+  "model": {
+    "n_estimators": 300,
+    "max_depth": 20,
+    "min_samples_split": 5,
+    "min_samples_leaf": 2,
+    "class_weight": "balanced",
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "min_distance_epochs": 10,
+  "fold_sha256": "9b1a785ae430c2da593e508bd7498fa7d658cf0d6921aaa7d9e4b856a6441b7e",
+  "status": "exploratory; development cohort only"
+}

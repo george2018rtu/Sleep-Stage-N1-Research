@@ -1,0 +1,24 @@
+{
+  "row": {
+    "recording": "SC4441E0",
+    "participant": "SC444",
+    "psg_mode": "validated_header_only",
+    "hypnogram": "SC4441EC-Hypnogram.edf",
+    "hypnogram_sha256": "53d89034a0b51533ffc0a25096dc17715668fad41d6ea117510f0e54e4de8516",
+    "sfreq": 100.0,
+    "n_times": 7860000,
+    "complete_signal_epochs": 2620,
+    "old_duration_s": 78599,
+    "corrected_duration_s": 78600,
+    "archived_retained": 2620,
+    "old_retained": 2620,
+    "corrected_retained": 2620,
+    "archive_vs_old_missing": 0,
+    "archive_vs_old_extra": 0,
+    "archive_vs_old_changed_labels": 0,
+    "added_epochs": 0,
+    "removed_epochs": 0,
+    "changed_labels": 0
+  },
+  "differences": []
+}

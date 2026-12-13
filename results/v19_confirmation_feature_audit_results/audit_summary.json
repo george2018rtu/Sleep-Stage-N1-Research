@@ -1,0 +1,19 @@
+{
+  "recordings_expected": 20,
+  "recordings_completed": 20,
+  "recordings_failed": 0,
+  "epochs_compared": 45808,
+  "values_compared": 1007776,
+  "mismatched_values": 16,
+  "mismatched_epochs": 2,
+  "near_flat_ratio_mismatches": 16,
+  "other_mismatches": 0,
+  "psg_checksums_verified": 20,
+  "hypnogram_checksums_verified": 20,
+  "reference": "reconstructed, not original archived features",
+  "prediction_reproduction": true,
+  "complete": true,
+  "numerical_all_values_match": false,
+  "independent_predictions_match_archive": true,
+  "qualified_numerical_agreement": true
+}

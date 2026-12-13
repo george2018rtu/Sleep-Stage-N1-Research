@@ -1,0 +1,24 @@
+{
+  "row": {
+    "recording": "SC4422E0",
+    "participant": "SC442",
+    "psg_mode": "validated_header_only",
+    "hypnogram": "SC4422EA-Hypnogram.edf",
+    "hypnogram_sha256": "36fe5d418f7e1726f9c10ca9a807ba72678b938fcb632984a10a704033da145e",
+    "sfreq": 100.0,
+    "n_times": 8046000,
+    "complete_signal_epochs": 2682,
+    "old_duration_s": 80459,
+    "corrected_duration_s": 80460,
+    "archived_retained": 2682,
+    "old_retained": 2682,
+    "corrected_retained": 2682,
+    "archive_vs_old_missing": 0,
+    "archive_vs_old_extra": 0,
+    "archive_vs_old_changed_labels": 0,
+    "added_epochs": 0,
+    "removed_epochs": 0,
+    "changed_labels": 0
+  },
+  "differences": []
+}

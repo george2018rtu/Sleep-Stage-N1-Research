@@ -124,3 +124,17 @@ Original dataset DOI: https://doi.org/10.13026/C2X676
 Original dataset license: Open Data Commons Attribution License v1.0 (ODC-By 1.0): https://physionet.org/content/sleep-edfx/view-license/1.0.0/
 
 The derived file contains handcrafted sleep-staging features and reference labels rather than original PSG waveforms. The repository's MIT License applies to the original code and does not replace the source dataset's license.
+
+## Extended Reproducibility and Verification
+
+The final manuscript includes additional experiments and verification procedures:
+
+- **Randomized predecessor controls:** Ten randomization seeds (42–51), with a mean N1 F1 of 0.3263 compared with 0.3943 for correctly aligned physiological context.
+- **Recording-duration audit:** Verified that the corrected duration calculation preserves all 110,859 development epochs and reference-stage labels.
+- **Confirmation feature audit:** Independent numerical feature extraction across all 20 confirmation recordings reproduced every archived prediction for both Random Forest models.
+- **Temporal controls:** Majority-vote smoothing, Hidden Markov Model smoothing, centered physiological context, and retrospective Wake trimming.
+- **Stage-specific performance:** Complete precision, recall, F1 scores, and reference-stage support for both cohorts.
+
+The additional scripts are available in `scripts/`, with corresponding results in `results/`. The software environment is documented in `requirements-v19-lock.txt`.
+
+Both cohorts originate from Sleep-EDF Expanded; the confirmation experiment does not constitute external-dataset validation.
